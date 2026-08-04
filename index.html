@@ -1,0 +1,610 @@
+Nenhum selecionado 
+
+Pular para o conteúdo
+Como usar o E-mail de SEED com leitores de tela
+from:(aghata.vargas.souza@escola.pr.gov.br)
+Ativar as notificações na área de trabalho para o E-mail de SEED.
+   OK  Agora não(a)
+1 de 15
+(sem assunto)
+Caixa de entrada
+
+AGHATA SOPHIA DE VARGAS SOUZA <aghata.vargas.souza@escola.pr.gov.br>
+Anexos
+28 de jul. de 2026, 08:41 (há 7 dias)
+para mim
+
+trabalho...........
+ 1 anexo
+  •  Verificados pelo Gmail
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mundo dos Trabalhos Artesanais</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Nunito:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --lilas: #E6D5F2;
+    --lilas-claro: #F5EEF8;
+    --roxo: #6B3FA0;
+    --roxo-escuro: #4A2C7A;
+    --texto: #3D2B4F;
+  }
+
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: 'Nunito', sans-serif;
+    background: linear-gradient(135deg, #E6D5F2 0%, #F5EEF8 50%, #E8D4F0 100%);
+    color: var(--texto);
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  /* Header */
+  header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(12px);
+    padding: 14px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 1000;
+    box-shadow: 0 2px 20px rgba(107, 63, 160, 0.12);
+  }
+
+  .logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+    color: var(--roxo);
+    font-weight: 700;
+  }
+
+  /* Hamburger */
+  .hamburger {
+    width: 32px;
+    height: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    cursor: pointer;
+    z-index: 1100;
+  }
+
+  .hamburger span {
+    display: block;
+    height: 3px;
+    width: 100%;
+    background: var(--roxo);
+    border-radius: 3px;
+    transition: all 0.35s ease;
+  }
+
+  .hamburger.active span:nth-child(1) {
+    transform: translateY(10.5px) rotate(45deg);
+  }
+  .hamburger.active span:nth-child(2) {
+    opacity: 0;
+  }
+  .hamburger.active span:nth-child(3) {
+    transform: translateY(-10.5px) rotate(-45deg);
+  }
+
+  /* Menu lateral */
+  .menu-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(74, 44, 122, 0.4);
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.35s ease;
+    z-index: 999;
+  }
+
+  .menu-overlay.open {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  nav {
+    position: fixed;
+    top: 0;
+    left: -300px;
+    width: 280px;
+    height: 100%;
+    background: linear-gradient(180deg, #F8F0FC, #EDE0F5);
+    padding: 80px 0 30px;
+    transition: left 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    z-index: 1001;
+    box-shadow: 8px 0 30px rgba(0,0,0,0.1);
+  }
+
+  nav.open {
+    left: 0;
+  }
+
+  nav ul {
+    list-style: none;
+  }
+
+  nav li a {
+    display: block;
+    padding: 16px 32px;
+    color: var(--roxo-escuro);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.05rem;
+    transition: all 0.25s;
+    border-left: 4px solid transparent;
+  }
+
+  nav li a:hover,
+  nav li a.active {
+    background: rgba(107, 63, 160, 0.1);
+    border-left-color: var(--roxo);
+    color: var(--roxo);
+  }
+
+  /* Layout principal */
+  .container {
+    display: flex;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 90px 20px 60px;
+    gap: 30px;
+    min-height: 100vh;
+  }
+
+  .content {
+    flex: 1;
+    max-width: 720px;
+  }
+
+  /* Seções */
+  .page {
+    display: none;
+    animation: fadeIn 0.5s ease;
+  }
+
+  .page.active {
+    display: block;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(12px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  h1, h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--roxo);
+    margin-bottom: 18px;
+  }
+
+  h1 {
+    font-size: 2.4rem;
+    line-height: 1.2;
+  }
+
+  h2 {
+    font-size: 1.9rem;
+  }
+
+  h3 {
+    font-family: 'Playfair Display', serif;
+    color: var(--roxo-escuro);
+    font-size: 1.35rem;
+    margin: 22px 0 10px;
+  }
+
+  p {
+    font-size: 1.05rem;
+    line-height: 1.75;
+    margin-bottom: 16px;
+  }
+
+  ul, ol {
+    margin: 12px 0 20px 24px;
+  }
+
+  li {
+    margin-bottom: 8px;
+    line-height: 1.6;
+  }
+
+  .card {
+    background: rgba(255,255,255,0.7);
+    border-radius: 16px;
+    padding: 20px 24px;
+    margin: 18px 0;
+    box-shadow: 0 4px 18px rgba(107, 63, 160, 0.08);
+    border: 1px solid rgba(107, 63, 160, 0.1);
+  }
+
+  .video-list a {
+    display: block;
+    background: white;
+    padding: 14px 18px;
+    margin: 10px 0;
+    border-radius: 12px;
+    text-decoration: none;
+    color: var(--roxo);
+    font-weight: 600;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+
+  .video-list a:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(107, 63, 160, 0.15);
+  }
+
+  /* Decoração direita - caule com folhagem */
+  .decoration {
+    width: 180px;
+    flex-shrink: 0;
+    position: sticky;
+    top: 100px;
+    height: fit-content;
+    display: flex;
+    justify-content: center;
+  }
+
+  .stem-svg {
+    width: 140px;
+    opacity: 0.85;
+  }
+
+  /* Acessibilidade */
+  .a11y-bar {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    z-index: 900;
+  }
+
+  .a11y-btn {
+    background: var(--roxo);
+    color: white;
+    border: none;
+    padding: 14px 20px;
+    border-radius: 50px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 6px 20px rgba(107, 63, 160, 0.35);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: transform 0.2s, background 0.2s;
+  }
+
+  .a11y-btn:hover {
+    background: var(--roxo-escuro);
+    transform: scale(1.05);
+  }
+
+  .a11y-btn.speaking {
+    background: #8B5CF6;
+    animation: pulse 1.5s infinite;
+  }
+
+  @keyframes pulse {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(139, 92, 246, 0.5); }
+    50% { box-shadow: 0 0 0 12px rgba(139, 92, 246, 0); }
+  }
+
+  /* Responsivo */
+  @media (max-width: 900px) {
+    .decoration { display: none; }
+    .container { padding: 80px 16px 100px; }
+    h1 { font-size: 1.9rem; }
+    h2 { font-size: 1.55rem; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">✦ Artesãos</div>
+  <div class="hamburger" id="hamburger" aria-label="Abrir menu">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+</header>
+
+<div class="menu-overlay" id="overlay"></div>
+
+<nav id="menu">
+  <ul>
+    <li><a href="#" data-page="intro" class="active">1. Introdução</a></li>
+    <li><a href="#" data-page="variacoes">2. Variações de Trabalho</a></li>
+    <li><a href="#" data-page="dificuldades">3. Dificuldades</a></li>
+    <li><a href="#" data-page="vendas">4. Vendas & Mundo Digital</a></li>
+    <li><a href="#" data-page="ideias">5. Ideias para Começar</a></li>
+    <li><a href="#" data-page="chenille">6. Hastes de Chenille</a></li>
+    <li><a href="#" data-page="conclusao">7. Conclusão Crítica</a></li>
+  </ul>
+</nav>
+
+<div class="container">
+  <main class="content">
+
+    <!-- 1. INTRODUÇÃO -->
+    <section class="page active" id="intro">
+      <h1>O Coração das Mãos que Criam</h1>
+      <p>O trabalho artesanal é muito mais do que objetos feitos à mão. É a materialização de histórias, culturas e emoções. Cada peça carrega a marca única de quem a criou — o tempo, o carinho e a identidade de um ser humano.</p>
+      <div class="card">
+        <h3>Por que é tão importante?</h3>
+        <p>Em um mundo dominado pela produção em massa e pela velocidade, o artesanato nos devolve o valor do tempo lento, da atenção plena e da conexão com a matéria. Ele gera renda, preserva tradições e fortalece comunidades. Além disso, promove bem-estar mental: criar com as mãos é uma forma poderosa de meditação ativa.</p>
+      </div>
+      <h3>Como tudo começou?</h3>
+      <p>O artesanato nasceu com a própria humanidade. Há dezenas de milhares de anos, nossos ancestrais já moldavam argila, trançavam fibras e esculpiam madeira e osso. Não existia indústria — tudo era feito à mão por necessidade e, depois, por expressão. Com o tempo, as técnicas se especializaram, gerando ofícios como a cerâmica, a tecelagem, a marcenaria, o bordado e tantos outros.</p>
+      <p>No Brasil, o artesanato se misturou às raízes indígenas, africanas e europeias, criando uma riqueza cultural extraordinária que ainda hoje pulsa em feiras, ateliês e lares espalhados pelo país.</p>
+    </section>
+
+    <!-- 2. VARIAÇÕES -->
+    <section class="page" id="variacoes">
+      <h2>As Muitas Faces do Fazer à Mão</h2>
+      <p>O universo artesanal é vasto e colorido. Cada técnica exige um olhar diferente, materiais distintos e uma relação particular com o tempo.</p>
+      <div class="card">
+        <h3>Principais variações</h3>
+        <ul>
+          <li><strong>Cerâmica e modelagem</strong> — do barro ao forno, criando utilitários e esculturas.</li>
+          <li><strong>Tecelagem e crochê</strong> — fios que se transformam em panos, tapetes e peças de vestuário.</li>
+          <li><strong>Marcenaria e entalhe</strong> — a madeira ganhando forma e vida.</li>
+          <li><strong>Bijuteria e macramê</strong> — acessórios únicos feitos com precisão e delicadeza.</li>
+          <li><strong>Costura criativa e patchwork</strong> — retalhos que se tornam histórias.</li>
+          <li><strong>Papelaria artesanal</strong> — cadernos, cartões e objetos de papel feitos com alma.</li>
+          <li><strong>Trabalho com hastes de chenille</strong> — material simples e versátil que permite flores, animais e decorações incríveis.</li>
+        </ul>
+      </div>
+      <p>Cada uma dessas práticas pode ser tanto um hobby terapêutico quanto uma fonte de renda séria. O importante é encontrar aquela que ressoa com suas mãos e seu coração.</p>
+    </section>
+
+    <!-- 3. DIFICULDADES -->
+    <section class="page" id="dificuldades">
+      <h2>Os Desafios Silenciosos dos Artesãos</h2>
+      <p>Por trás de cada peça linda existe um caminho repleto de obstáculos. Muitos artesãos enfrentam dificuldades que raramente aparecem nas fotos das redes sociais.</p>
+      <div class="card">
+        <h3>Principais dificuldades</h3>
+        <ul>
+          <li><strong>Precificação justa</strong> — como cobrar o valor real do tempo, material e criatividade sem espantar o cliente?</li>
+          <li><strong>Concorrência com produtos industrializados</strong> — peças baratas e iguais que chegam em massa.</li>
+          <li><strong>Instabilidade financeira</strong> — meses de boas vendas e outros de quase nada.</li>
+          <li><strong>Falta de reconhecimento</strong> — muitas vezes o trabalho é visto como “passatempo” e não como profissão.</li>
+          <li><strong>Cansaço físico e mental</strong> — longas horas em posturas repetitivas e a pressão de sempre inovar.</li>
+          <li><strong>Acesso a materiais de qualidade</strong> — preços altos e dificuldade de encontrar fornecedores confiáveis.</li>
+        </ul>
+      </div>
+      <p>Apesar de tudo, a maioria continua. Porque criar com as mãos é, para muitos, uma necessidade da alma.</p>
+    </section>
+
+    <!-- 4. VENDAS E DIGITAL -->
+    <section class="page" id="vendas">
+      <h2>De Onde o Artesão Vende — e a Virada Digital</h2>
+      <p>Tradicionalmente, os artesãos vendiam em feiras livres, mercados municipais, lojas de presentes e ateliês próprios. O contato face a face era o principal canal.</p>
+      <div class="card">
+        <h3>A difícil mudança para o digital</h3>
+        <p>Com a chegada das redes sociais e dos marketplaces, o jogo mudou. De repente, era preciso fotografar bem, escrever legendas, entender algoritmos, responder mensagens à noite e competir com milhares de outros criadores.</p>
+        <p>Muitos artesãos mais velhos ou menos familiarizados com tecnologia sentiram-se perdidos. A curva de aprendizado foi (e ainda é) íngreme: criar perfil no Instagram, abrir loja no Elo7 ou Shopee, usar Canva, gravar reels… tudo isso enquanto continua produzindo com as mãos.</p>
+        <p>Ainda assim, quem conseguiu atravessar essa ponte descobriu um mundo novo: clientes de todo o Brasil, pedidos personalizados e a possibilidade de viver do ofício sem depender apenas das feiras presenciais.</p>
+      </div>
+    </section>
+
+    <!-- 5. IDEIAS PARA COMEÇAR -->
+    <section class="page" id="ideias">
+      <h2>Ideias para Quem Quer Começar a Criar</h2>
+      <p>Se você sente o chamado das mãos, aqui vão algumas ideias acessíveis e como dar os primeiros passos em cada uma:</p>
+
+      <div class="card">
+        <h3>1. Crochê ou tricô de peças pequenas</h3>
+        <p>Comece com porta-copos, tiaras ou amigurumis simples. Materiais: agulha e fio de algodão. Há milhares de vídeos gratuitos no YouTube. Pratique pontos básicos por 20 minutos todos os dias.</p>
+      </div>
+
+      <div class="card">
+        <h3>2. Bijuteria com miçangas e arames</h3>
+        <p>Compre um kit básico de miçangas, alicates e arame. Faça brincos e pulseiras. Venda para amigas primeiro. É barato de começar e o retorno é rápido.</p>
+      </div>
+
+      <div class="card">
+        <h3>3. Cadernos e papelaria artesanal</h3>
+        <p>Use papel reciclado, costura japonesa ou espiral. Decore com carimbos e aquarela. Ideal para quem gosta de organização e detalhes.</p>
+      </div>
+
+      <div class="card">
+        <h3>4. Macramê de parede</h3>
+        <p>Cordas de algodão e um suporte de madeira. Técnicas de nós são fáceis de aprender e o resultado visual é impactante.</p>
+      </div>
+
+      <div class="card">
+        <h3>5. Flores e decorações com hastes de chenille</h3>
+        <p>Material baratíssimo, maleável e colorido. Perfeito para iniciantes e para quem quer resultados rápidos e lindos. (Veja a página especial sobre isso!)</p>
+      </div>
+
+      <p><strong>Dica de ouro:</strong> comece pequeno, fotografe bem o que fizer e compartilhe. A prática constante é o melhor professor.</p>
+    </section>
+
+    <!-- 6. HASTES DE CHENILLE -->
+    <section class="page" id="chenille">
+      <h2>Hastes de Chenille — Beleza em Fios Felpudos</h2>
+      <p>As hastes de chenille (também conhecidas como limpa-cachimbo artesanal) são fios de arame revestidos por fibras macias e coloridas. Extremamente maleáveis, permitem criar flores, animais, arranjos e decorações com acabamento delicado e profissional.</p>
+
+      <div class="card">
+        <h3>Como é produzida a haste de chenille?</h3>
+        <p>O processo industrial envolve um arame central fino que gira enquanto fibras têxteis (geralmente acrílico ou poliéster) são enroladas e cortadas em volta dele, formando o aspecto “felpudo” característico. Depois são cortadas no comprimento desejado (geralmente 30 cm) e tingidas em dezenas de cores. O resultado é um material leve, barato e extremamente versátil.</p>
+      </div>
+
+      <h3>Como começar a trabalhar com elas</h3>
+      <ol>
+        <li>Compre um pacote de hastes coloridas (encontre facilmente em lojas de artesanato ou online).</li>
+        <li>Tenha uma tesoura e, se quiser, cola quente ou fita floral.</li>
+        <li>Comece dobrando e torcendo as hastes para formar pétalas.</li>
+        <li>Una várias hastes no centro para criar o miolo da flor.</li>
+        <li>Use hastes verdes para fazer folhas e o caule.</li>
+      </ol>
+
+      <h3>Videoaulas recomendadas</h3>
+      <div class="video-list">
+        <a href="https://www.youtube.com/watch?v=qb0QW-o8btA" target="_blank" rel="noopener">▶ DIY FLOWER – Como fazer flor com haste de chenille</a>
+        <a href="https://www.youtube.com/watch?v=M-YQftN-JGA" target="_blank" rel="noopener">▶ Como fazer lindas tulipas com hastes de chenille (passo a passo)</a>
+        <a href="https://www.youtube.com/watch?v=297x3oaq1wM" target="_blank" rel="noopener">▶ Flor de haste de chenille {DIY}</a>
+        <a href="https://www.youtube.com/watch?v=a3mcxJtmCMw" target="_blank" rel="noopener">▶ Easy Rose of Pipe Cleaner (em inglês, visual claro)</a>
+      </div>
+    </section>
+
+    <!-- 7. CONCLUSÃO CRÍTICA -->
+    <section class="page" id="conclusao">
+      <h2>Olhar Crítico — O Outro Lado do Artesanato</h2>
+      <p>Romantizar o trabalho artesanal é fácil. Mas é preciso também reconhecer os lados difíceis, as armadilhas e os momentos de desânimo que muitos enfrentam.</p>
+      <p>Abaixo você encontra vídeos que tratam com honestidade das dificuldades, do desejo de desistir e dos perigos do mercado criativo. Assistir a esses conteúdos é um ato de maturidade e autocuidado.</p>
+
+      <div class="video-list">
+        <a href="https://www.youtube.com/watch?v=zNi0k7XvJ7s" target="_blank" rel="noopener">▶ Penso em DESISTIR do Artesanato :( — Fernanda Lacerda</a>
+        <a href="https://www.youtube.com/watch?v=c8xEYpiPGzI" target="_blank" rel="noopener">▶ O mundo do artesanato tem muitos perigos — Silvia Dotti</a>
+        <a href="https://www.youtube.com/watch?v=1jWa495YR8M" target="_blank" rel="noopener">▶ Dificuldades de produzir peças de artesanato e como superá-las</a>
+        <a href="https://www.youtube.com/watch?v=1DgjludiYfQ" target="_blank" rel="noopener">▶ Erros que te impedem de vender artesanato</a>
+      </div>
+
+      <div class="card" style="margin-top: 28px;">
+        <p style="margin-bottom:0;"><em>“Criar é um ato de resistência e de amor. Mas também é trabalho — e todo trabalho merece respeito, valor justo e espaços de fala verdadeira.”</em></p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Decoração lateral direita -->
+  <aside class="decoration" aria-hidden="true">
+    <svg class="stem-svg" viewBox="0 0 120 420" xmlns="http://www.w3.org/2000/svg">
+      <!-- Caule principal -->
+      <path d="M60 420 Q58 320 62 220 Q65 120 58 40" stroke="#5A8A5A" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+      <!-- Folhas delicadas -->
+      <path d="M60 380 Q30 360 25 340 Q40 345 60 355" fill="#7CB87C" opacity="0.9"/>
+      <path d="M60 340 Q90 320 95 300 Q80 308 60 320" fill="#6BAF6B" opacity="0.85"/>
+      <path d="M61 290 Q28 275 22 250 Q40 258 61 270" fill="#8BC98B" opacity="0.9"/>
+      <path d="M60 250 Q92 235 98 210 Q82 220 60 235" fill="#7CB87C" opacity="0.85"/>
+      <path d="M62 200 Q32 185 26 160 Q42 168 62 180" fill="#6BAF6B" opacity="0.9"/>
+      <path d="M59 160 Q88 145 94 120 Q78 130 59 145" fill="#8BC98B" opacity="0.85"/>
+      <path d="M60 120 Q35 105 30 80 Q45 88 60 100" fill="#7CB87C" opacity="0.9"/>
+      <path d="M61 80 Q85 65 90 42 Q75 52 61 65" fill="#6BAF6B" opacity="0.85"/>
+      <!-- Broto no topo -->
+      <ellipse cx="58" cy="32" rx="8" ry="12" fill="#9AD09A" opacity="0.95"/>
+      <ellipse cx="58" cy="28" rx="5" ry="7" fill="#B8E0B8"/>
+    </svg>
+  </aside>
+</div>
+
+<!-- Botão de acessibilidade -->
+<div class="a11y-bar">
+  <button class="a11y-btn" id="audioBtn" aria-label="Ativar descrição em áudio da página atual">
+    <span>🔊</span>
+    <span id="audioLabel">Ouvir página</span>
+  </button>
+</div>
+
+<script>
+  // Menu hamburger
+  const hamburger = document.getElementById('hamburger');
+  const menu = document.getElementById('menu');
+  const overlay = document.getElementById('overlay');
+
+  function toggleMenu() {
+    hamburger.classList.toggle('active');
+    menu.classList.toggle('open');
+    overlay.classList.toggle('open');
+  }
+
+  hamburger.addEventListener('click', toggleMenu);
+  overlay.addEventListener('click', toggleMenu);
+
+  // Navegação entre páginas
+  const links = document.querySelectorAll('nav a');
+  const pages = document.querySelectorAll('.page');
+
+  links.forEach(link => {
+    link.addEventListener('click', (e) => {
+      e.preventDefault();
+      const target = link.getAttribute('data-page');
+
+      // Atualiza menu
+      links.forEach(l => l.classList.remove('active'));
+      link.classList.add('active');
+
+      // Mostra página
+      pages.forEach(p => p.classList.remove('active'));
+      document.getElementById(target).classList.add('active');
+
+      // Fecha menu no mobile
+      if (menu.classList.contains('open')) toggleMenu();
+
+      // Para áudio se estiver tocando
+      if (window.speechSynthesis.speaking) {
+        window.speechSynthesis.cancel();
+        resetAudioBtn();
+      }
+
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  });
+
+  // Acessibilidade - descrição em áudio
+  const audioBtn = document.getElementById('audioBtn');
+  const audioLabel = document.getElementById('audioLabel');
+  let speaking = false;
+
+  function resetAudioBtn() {
+    speaking = false;
+    audioBtn.classList.remove('speaking');
+    audioLabel.textContent = 'Ouvir página';
+  }
+
+  audioBtn.addEventListener('click', () => {
+    if (speaking) {
+      window.speechSynthesis.cancel();
+      resetAudioBtn();
+      return;
+    }
+
+    const activePage = document.querySelector('.page.active');
+    if (!activePage) return;
+
+    // Extrai texto limpo
+    let text = '';
+    activePage.querySelectorAll('h1, h2, h3, p, li').forEach(el => {
+      text += el.innerText + '. ';
+    });
+
+    const utterance = new SpeechSynthesisUtterance(text);
+    utterance.lang = 'pt-BR';
+    utterance.rate = 0.95;
+    utterance.pitch = 1;
+
+    utterance.onstart = () => {
+      speaking = true;
+      audioBtn.classList.add('speaking');
+      audioLabel.textContent = 'Parar áudio';
+    };
+
+    utterance.onend = resetAudioBtn;
+    utterance.onerror = resetAudioBtn;
+
+    window.speechSynthesis.speak(utterance);
+  });
+</script>
+</body>
+</html>
+<!DOCTYPE html>.html
